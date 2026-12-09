@@ -1,6 +1,5 @@
 ## 💫 About Me:
-Computer Science graduate, 42 Beirut student, and someone who enjoys figuring out how things work (and occasionally wondering why they don't 🙂).<br><br>- 💻 Currently working on coding projects.<br>- 🌱 Currently learning C and software development.<br>- 🔍 Interested in backend, data, and UI/UX.<br>- 🤝 Open to collaborating on interesting projects.<br>- 💬 Always happy to talk tech!
-
+Computer Science graduate, 42 Beirut student, and someone who enjoys figuring out how things work (and occasionally wondering why they don't 🙂).<br><br>- 💻 Currently working on coding projects.<br>- 🌱 Currently learning algorithms and software development.<br>- 🔍 Interested in Software development, backend, data, and UI/UX.<br>- 🤝 Open to collaborating on interesting projects.<br>- 💬 Always happy to talk tech!
 
 #### 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/razanzbib) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:zbibrazan147@gmail.com) 
