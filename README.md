@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 👋 Hey, I'm Razan!<br><br>Computer Science graduate @ Lebanese University | 42 Beirut student.<br>Someone who enjoys figuring out how things work (and occasionally wondering why they don't).<br><br>- 💻 Currently working on coding projects.<br>- 🌱 Currently learning C and software development.<br>- 🔍 Interested in backend, data, and UI/UX.<br>- 🤝 Open to collaborating on interesting projects.<br>- 💬 Always happy to talk tech!
+## Computer Science graduate, 42 Beirut student, and someone who enjoys figuring out how things work (and occasionally wondering why they don't).<br><br>- 💻 Currently working on coding projects.<br>- 🌱 Currently learning C and software development.<br>- 🔍 Interested in backend, data, and UI/UX.<br>- 🤝 Open to collaborating on interesting projects.<br>- 💬 Always happy to talk tech!
 
 
 ## 🌐 Socials:
