@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 👋 Hey, I'm Razan!<br><br>Computer Science graduate, 42 Beirut student, and someone who enjoys figuring out how things work (and occasionally wondering why they don't 🌝).<br><br>- 💻 **Currently working on:** Coding projects and exploring new ideas.<br>- 🌱 **Currently learning:** algorithms and a little bit of everything along the way.<br>- 🔍 **Interested in:** Software development, backend, data, and UI/UX.<br>- 🤝 **Open to:** Collaborating on interesting projects and learning from other developers.<br>- 💬 **Ask me about:** Programming, tech, or anything I'm currently geeking out about.<br><br>
+## 👋 Hey, I'm Razan!<br><br>Computer Science graduate @ Lebanese University | 42 Beirut student.<br>Someone who enjoys figuring out how things work (and occasionally wondering why they don't).<br><br>- 💻 Currently working on coding projects.<br>- 🌱 Currently learning C and software development.<br>- 🔍 Interested in backend, data, and UI/UX.<br>- 🤝 Open to collaborating on interesting projects.<br>- 💬 Always happy to talk tech!
 
 
 ## 🌐 Socials:
@@ -13,9 +13,9 @@
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=razan-z&theme=shadow_blue&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
----
-[![](https://komarev.com/ghpvc/?username=razan-z&icon=9&color=1)](https://visitcount.itsvg.in)
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=razan-z&limit=5&theme=shadow_blue&combine_all_yearly_contributions=true)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
